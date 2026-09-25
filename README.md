@@ -122,3 +122,12 @@ For more examples and detailed interpretation guide, see [OUTPUT.md](OUTPUT.md)
 ## License
 
 See LICENSE file for details.
+
+@misc{vijayaraghavan2026ledml,
+  title={LED-ML: Causal Lens of Layer-wise Energy Dissipation in LLM},
+  author={Vijayaraghavan, Sudharsan},
+  year={2026},
+  howpublished={Zenodo Preprint},
+  doi={10.5281/zenodo.21967890},
+  url={https://doi.org}
+}
