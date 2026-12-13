@@ -1,6 +1,7 @@
 # LED-ML
 
 *Paper*: [LED-ML v0.1.0](https://zenodo.org/records/21967890) [DOI: 10.5281/zenodo.21967890]
+*Paper*: [LED-ML v0.1.0](https://arxiv.org/abs/2612.11729) [DOI: https://doi.org/10.48550/arXiv.2612.11729]
 
 *PyPi package*: https://pypi.org/project/led-ml [pip install led-ml]
 
